@@ -1,0 +1,58 @@
+[
+  {
+    "id": "exp-101",
+    "title": "Whole Foods Market Groceries",
+    "amount": 84.50,
+    "category": "Food",
+    "date": "2026-11-26",
+    "notes": "Weekly produce and pantry essentials"
+  },
+  {
+    "id": "exp-102",
+    "title": "Metro Transit Monthly Pass",
+    "amount": 48.00,
+    "category": "Transport",
+    "date": "2026-11-24",
+    "notes": "Commuter rail & subway pass"
+  },
+  {
+    "id": "exp-103",
+    "title": "Cloud & Fiber Internet Bill",
+    "amount": 65.99,
+    "category": "Utilities",
+    "date": "2026-11-21",
+    "notes": "Monthly gigabit home broadband"
+  },
+  {
+    "id": "exp-104",
+    "title": "Cinema & IMAX Tickets",
+    "amount": 32.00,
+    "category": "Entertainment",
+    "date": "2026-11-18",
+    "notes": "Weekend movie night"
+  },
+  {
+    "id": "exp-105",
+    "title": "Ergonomic Desk Lamp",
+    "amount": 54.25,
+    "category": "Shopping",
+    "date": "2026-11-15",
+    "notes": "Home office lighting upgrade"
+  },
+  {
+    "id": "exp-106",
+    "title": "Pharmacy & Vitamins",
+    "amount": 27.80,
+    "category": "Health",
+    "date": "2026-11-12",
+    "notes": "Winter wellness supplements"
+  },
+  {
+    "id": "exp-107",
+    "title": "Artisan Coffee & Lunch",
+    "amount": 19.40,
+    "category": "Food",
+    "date": "2026-11-09",
+    "notes": "Working lunch near downtown"
+  }
+]
